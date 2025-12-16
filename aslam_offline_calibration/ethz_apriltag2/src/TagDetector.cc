@@ -116,7 +116,7 @@ namespace AprilTags {
    * segsigma has been optimized to avoid a redundant filter
    * operation.
    */
-  float segSigma = 0.8f;
+  float segSigma = 0.8f * 2;
 
   if (sigma > 0) {
     int filtsz = ((int) max(3.0f, 3*sigma)) | 1;
